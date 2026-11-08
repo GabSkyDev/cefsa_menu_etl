@@ -45,3 +45,6 @@ def extract_menu() -> str:
         cardapio_raw = texto[inicio:fim]
 
         return cardapio_raw
+
+if __name__ == "__main__":
+    print(extract_menu())
