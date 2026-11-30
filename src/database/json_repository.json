@@ -1,9 +1,9 @@
 {
-    "semana": "23/11/26 à 27/11/26",
+    "semana": "30/11/26 à 04/12 /26",
     "dias": [
         {
             "dia": "Terça",
-            "data": "2026-11-24",
+            "data": "2026-12-01",
             "refeicoes": {
                 "cafe_da_manha": [
                     "Pão com margarina",
@@ -14,27 +14,28 @@
                 "almoco_jantar": [
                     "Salada de folhas produzido na horta do CEFSA",
                     "Arroz",
+                    "Arroz cremoso com alho porró",
                     "Feijão",
-                    "Bife de panela produzido na Agroindustrial Salvador Arena",
-                    "Purê misto",
+                    "Bife de Acebolado produzido na Agroindustrial Salvador Arena",
+                    "Batata corada",
                     "Ovo cozido produzido na Agroindustrial Salvador Arena",
-                    "Mousse de Maracujá"
+                    "Pudim de Baunilha"
                 ],
                 "lanche": [
-                    "Enroladinho de Bauru",
-                    "Banana",
+                    "Pão com patê de frango",
+                    "Maçã",
                     "Suco de Uva"
                 ],
                 "lanche_reforcado": [
-                    "Enroladinho de Bauru",
-                    "Banana",
+                    "Pão com patê de frango",
+                    "Maçã",
                     "Suco de Uva"
                 ]
             }
         },
         {
             "dia": "Quarta",
-            "data": "2026-11-25",
+            "data": "2026-12-02",
             "refeicoes": {
                 "cafe_da_manha": [
                     "Pão com margarina",
@@ -43,28 +44,29 @@
                     "Bisnaga integral"
                 ],
                 "almoco_jantar": [
+                    "Salada de Alface produzido na horta do CEFSA",
                     "Arroz",
-                    "Feijoada",
-                    "Couve refogada produzida na horta do CEFSA",
-                    "Farofa",
-                    "Laranja",
-                    "Suco de laranja"
+                    "Feijão",
+                    "Copa lombo ao molho de abacaxi",
+                    "Legumes sautée",
+                    "Melão",
+                    "Suco de Maracujá"
                 ],
                 "lanche": [
-                    "Enroladinho de frango com cenoura",
-                    "Goiaba",
-                    "Suco de Laranja"
+                    "Torta de carne moída",
+                    "Banana",
+                    "Suco de Maracujá"
                 ],
                 "lanche_reforcado": [
-                    "Enroladinho de frango com cenoura",
-                    "Goiaba",
-                    "Suco de Laranja"
+                    "Torta de carne moída",
+                    "Banana",
+                    "Suco de Maracujá"
                 ]
             }
         },
         {
             "dia": "Quinta",
-            "data": "2026-11-26",
+            "data": "2026-12-03",
             "refeicoes": {
                 "cafe_da_manha": [
                     "Pão com margarina",
@@ -73,29 +75,29 @@
                     "Bisnaga integral"
                 ],
                 "almoco_jantar": [
-                    "Salada de alface produzida na horta do CEFSA",
+                    "Salada de folhas produzida na horta do CEFSA",
                     "Arroz",
                     "Feijão",
-                    "Strogonoff de frango",
-                    "Batata chips",
+                    "Filé de frango à milanesa",
+                    "Creme de milho",
                     "Mamão",
-                    "Suco de Caju"
+                    "Suco de Abacaxi"
                 ],
                 "lanche": [
-                    "Torta à portuguesa",
+                    "Bolo formigueiro",
                     "Maçã",
-                    "Suco de Caju"
+                    "Iogurte"
                 ],
                 "lanche_reforcado": [
-                    "Torta à portuguesa",
+                    "Bolo formigueiro",
                     "Maçã",
-                    "Suco de Caju"
+                    "Iogurte"
                 ]
             }
         },
         {
             "dia": "Sexta",
-            "data": "2026-11-27",
+            "data": "2026-12-04",
             "refeicoes": {
                 "cafe_da_manha": [
                     "Pão com margarina",
@@ -106,20 +108,20 @@
                     "Salada de folhas produzida na horta do CEFSA",
                     "Arroz",
                     "Feijão",
-                    "Peixe à portuguesa",
-                    "Brócolis sautée",
-                    "Abacaxi",
-                    "Suco de Maracujá"
+                    "Costela assada produzida na Agroindustrial Salvador Arena",
+                    "Virado de abobrinha",
+                    "Laranja",
+                    "Suco de Abacaxi"
                 ],
                 "lanche": [
-                    "Enroladinho de carne desfiada",
-                    "Banana",
-                    "Suco de Maracujá"
+                    "Enroladinho de ricota produzido na Agroindustrial Salvador Arena",
+                    "Maçã",
+                    "Suco de Abacaxi"
                 ],
                 "lanche_reforcado": [
-                    "Enroladinho de carne desfiada",
-                    "Banana",
-                    "Suco de Maracujá"
+                    "Enroladinho de ricota produzido na Agroindustrial Salvador Arena",
+                    "Maçã",
+                    "Suco de Abacaxi"
                 ]
             }
         }
